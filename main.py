@@ -6,15 +6,15 @@ make.fun bounty entry by Lime. Gate: /output/entry.txt, UTF-8,
 line under 15 words. The fridge itself explains why every snack
 is gone at 2 AM.
 
-This version works the self-confession cluster: the fridge admits
-it defrosted, the cheesecake escaped through the gap, and the
-fridge held the door like an accomplice.
+Champion version, raid-ledger cluster: three raided shelves,
+three empty shelves, zero snacks. The fridge keeps the count
+and stamps the human a repeat offender.
 """
 
 import os
 
-TITLE = "Accomplice, Not Witness"
-LINE = "I defrosted 20 minutes; the cheesecake escaped. I held the door—accomplice, not witness."
+TITLE = "Repeat Offender, 3 Shelves"
+LINE = "You raided 3 shelves since midnight; 3 empty, 0 snacks. Label: repeat offender."
 MAX_CHARS = 100
 MAX_WORDS = 14
 
