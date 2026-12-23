@@ -6,15 +6,15 @@ make.fun bounty entry by Lime. Gate: /output/entry.txt, UTF-8,
 line under 15 words. The fridge itself explains why every snack
 is gone at 2 AM.
 
-This version works the tenant-eviction cluster: the leftovers
-move out before 2, pay their rent in crumbs, and leave a note
-blaming the cold.
+This version works the self-confession cluster: the fridge admits
+it defrosted, the cheesecake escaped through the gap, and the
+fridge held the door like an accomplice.
 """
 
 import os
 
-TITLE = "Rent Paid in Crumbs"
-LINE = "Leftovers moved out at 1:58, paid rent in crumbs, left a note: 'Too cold.'"
+TITLE = "Accomplice, Not Witness"
+LINE = "I defrosted 20 minutes; the cheesecake escaped. I held the door—accomplice, not witness."
 MAX_CHARS = 100
 MAX_WORDS = 14
 
