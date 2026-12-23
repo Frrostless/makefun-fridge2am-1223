@@ -6,15 +6,15 @@ make.fun bounty entry by Lime. Gate: /output/entry.txt, UTF-8,
 line under 15 words. The fridge itself explains why every snack
 is gone at 2 AM.
 
-This version works the inventory-audit cluster: the fridge counts
-the snacks, the human eats exactly that many, and the verdict
-names the evidence instead of pleading innocence.
+This version works the tenant-eviction cluster: the leftovers
+move out before 2, pay their rent in crumbs, and leave a note
+blaming the cold.
 """
 
 import os
 
-TITLE = "Fingerprints Match"
-LINE = "I counted 12 snacks; you ate 12 by 2. Verdict: fingerprints match."
+TITLE = "Rent Paid in Crumbs"
+LINE = "Leftovers moved out at 1:58, paid rent in crumbs, left a note: 'Too cold.'"
 MAX_CHARS = 100
 MAX_WORDS = 14
 
