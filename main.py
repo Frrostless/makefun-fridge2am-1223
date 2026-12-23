@@ -9,6 +9,7 @@ is gone at 2 AM.
 Champion version, raid-ledger cluster: three raided shelves,
 three empty shelves, zero snacks. The fridge keeps the count
 and stamps the human a repeat offender.
+Validation checks both character and word limits before writing.
 """
 
 import os
